@@ -1,5 +1,7 @@
 # Breast Cancer Detection: Binary Classification
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Khader-1/breast-cancer-classification/blob/main/breast_cancer_classification.ipynb)
+
 Machine Learning course project (IUG). Logistic regression and an artificial neural network,
 both in PyTorch, classify tumours in the Breast Cancer Wisconsin (Diagnostic) dataset as
 malignant or benign. Stage 1 trains on the original data; Stage 2 rebalances the training set
@@ -14,7 +16,12 @@ The notebook covers Stage 1 (original data) and Stage 2 (SMOTE on the training s
 plus early stopping, a decision threshold chosen on the validation set, and repeated
 stratified cross-validation.
 
-## Setup
+## Run in Colab
+
+Click the badge above, then **Runtime > Run all**. Colab already has PyTorch and
+scikit-learn. If `imblearn` is missing, run `!pip install imbalanced-learn` first.
+
+## Run locally
 
 Python 3.12 is recommended.
 
@@ -23,8 +30,6 @@ python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
 ```
-
-## Run
 
 ```bash
 jupyter notebook breast_cancer_classification.ipynb
