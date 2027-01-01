@@ -13,8 +13,8 @@ with SMOTE and trains again.
 - `requirements.txt`: package versions used.
 
 The notebook covers Stage 1 (original data) and Stage 2 (SMOTE on the training set only),
-plus early stopping, a decision threshold chosen on the validation set, and repeated
-stratified cross-validation.
+plus early stopping, a decision threshold chosen on the validation set, repeated
+stratified cross-validation, and a weighted loss compared with SMOTE.
 
 ## Run in Colab
 
